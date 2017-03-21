@@ -1,4 +1,5 @@
 ### TODO
 
-- Maps of cities, get maxmind data
+- Maps of cities
 - Add general AM/PM 
+- Dialog for create/update/delete on web page
